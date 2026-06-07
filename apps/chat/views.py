@@ -100,8 +100,8 @@ def transcode_to_aac(upload_file):
 
 User = get_user_model()  # <- ensures we use accounts.User
 
-PAYSTACK_SECRET_KEY = config("PAYSTACK_SECRET_KEY")
-PAYSTACK_PUBLIC_KEY = config("PAYSTACK_PUBLIC_KEY")
+PAYSTACK_SECRET_KEY = config("PAYSTACK_SECRET_KEY", default="")
+PAYSTACK_PUBLIC_KEY = config("PAYSTACK_PUBLIC_KEY", default="")
 FRONTEND_URL        = "http://localhost:5173"
 
 class BotPagination(PageNumberPagination):
