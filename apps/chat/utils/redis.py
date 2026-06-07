@@ -1,0 +1,1 @@
+from apps.redis_client import r

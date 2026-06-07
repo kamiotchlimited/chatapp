@@ -1,0 +1,25 @@
+# flyctl launch added from chatenv\.gitignore
+# created by virtualenv automatically
+chatenv\**\*
+
+# flyctl launch added from chatenv\Lib\site-packages\twisted\conch\newsfragments\.gitignore
+!chatenv\Lib\site-packages\twisted\conch\newsfragments\**\.gitignore
+
+# flyctl launch added from chatenv\Lib\site-packages\twisted\mail\newsfragments\.gitignore
+!chatenv\Lib\site-packages\twisted\mail\newsfragments\**\.gitignore
+
+# flyctl launch added from chatenv\Lib\site-packages\twisted\names\newsfragments\.gitignore
+!chatenv\Lib\site-packages\twisted\names\newsfragments\**\.gitignore
+
+# flyctl launch added from chatenv\Lib\site-packages\twisted\newsfragments\.gitignore
+!chatenv\Lib\site-packages\twisted\newsfragments\**\.gitignore
+
+# flyctl launch added from chatenv\Lib\site-packages\twisted\trial\newsfragments\.gitignore
+!chatenv\Lib\site-packages\twisted\trial\newsfragments\**\.gitignore
+
+# flyctl launch added from chatenv\Lib\site-packages\twisted\web\newsfragments\.gitignore
+!chatenv\Lib\site-packages\twisted\web\newsfragments\**\.gitignore
+
+# flyctl launch added from chatenv\Lib\site-packages\twisted\words\newsfragments\.gitignore
+!chatenv\Lib\site-packages\twisted\words\newsfragments\**\.gitignore
+fly.toml
