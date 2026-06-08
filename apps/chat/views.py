@@ -954,3 +954,17 @@ def get_user_bots(request):
     ]
 
     return Response(bots_data)
+
+
+@api_view(["GET"])
+@permission_classes([AllowAny])
+def app_version(request):
+    """
+    Returns app updates configuration, including the latest native APK version,
+    download URL, and whether a major reinstall is required.
+    """
+    return Response({
+        "version": "1.0.0",
+        "apk_url": "https://expo.dev/accounts/adeshinasmart/projects/chatapp-mobile/builds/ec4f5f8e-7d05-4de8-88b6-ab23222c12ad",
+        "required": False
+    })

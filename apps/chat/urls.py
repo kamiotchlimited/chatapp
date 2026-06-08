@@ -6,6 +6,7 @@ urlpatterns = [
     path("chat/<int:user_id>/", views.chat_detail, name="chat_detail"),
     path("inbox/", views.inbox, name="inbox"),
     path("mark-read/", views.mark_messages_read, name="mark-read"),
+    path("app-version/", views.app_version, name="app-version"),
 
     path("bots/", views.bot_list, name="bot-list"),
     path("bots/<int:bot_id>/questions/", views.bot_questions, name="bot-questions"),
