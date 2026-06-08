@@ -965,6 +965,6 @@ def app_version(request):
     """
     return Response({
         "version": "1.0.0",
-        "apk_url": "https://expo.dev/accounts/adeshinasmart/projects/chatapp-mobile/builds/ec4f5f8e-7d05-4de8-88b6-ab23222c12ad",
+        "apk_url": "https://expo.dev/accounts/adeshinasmart/projects/chatapp-mobile/builds/898e4b07-a9e7-4562-8fb3-8d5b89fc030f",
         "required": False
     })
