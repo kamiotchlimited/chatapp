@@ -40,7 +40,7 @@ ATTEMPT_CACHE_PREFIX = "password_reset_attempts_"
 MAX_ATTEMPTS = 5
 CACHE_TIMEOUT = 3600  # 1 hour lockout
 
-ALLOWED_IMAGE_TYPES    = ["image/jpeg", "image/png"]
+ALLOWED_IMAGE_TYPES    = ["image/jpeg", "image/jpg", "image/png", "application/octet-stream"]
 ALLOWED_EXTENSIONS     = [".jpg", ".jpeg", ".png"]
 MAX_AVATAR_SIZE_BYTES  = 5 * 1024 * 1024  # 5 MB
 
@@ -62,11 +62,12 @@ def compress_avatar(image_file):
     img.save(output, format="JPEG", quality=85, optimize=True)
     output.seek(0)
 
+    import uuid
     # Wrap in InMemoryUploadedFile so Django can save it like a normal upload
     return InMemoryUploadedFile(
         file=output,
         field_name="avatar",
-        name="avatar.jpg",          # always saved as .jpg after compression
+        name=f"avatar_{uuid.uuid4().hex[:12]}.jpg",
         content_type="image/jpeg",
         size=output.getbuffer().nbytes,
         charset=None,
