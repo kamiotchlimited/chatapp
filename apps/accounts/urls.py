@@ -1,8 +1,10 @@
 from django.urls import path
+from rest_framework_simplejwt.views import TokenRefreshView
 from .views import register, login_view, user_list_view,user_profile,users_list
 from . import views
 
 urlpatterns = [
+    path("api/token/refresh/", TokenRefreshView.as_view(), name="token-refresh"),
     path("register/", register, name="register"),
     path("login/", login_view, name="login"),
     path("users-list/", user_list_view, name="user-list"),
